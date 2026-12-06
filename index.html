@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodeQuest | Sample Event Page</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      footer {
+        font-size: 0.875rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header id="main-header">
+      <div class="header-inner">
+        <a class="wordmark" href="#top" aria-label="CodeQuest home">CQ<span>.</span></a>
+      </div>
+      <div class="hero-copy" id="top">
+        <p class="eyebrow">A sample event page</p>
+        <h1>CodeQuest</h1>
+        <p class="tagline">Learn by building. Grow by solving.</p>
+        <div class="hero-actions">
+          <button
+            class="button button-primary"
+            type="button"
+            onclick="document.getElementById('events').scrollIntoView({ behavior: 'smooth' })"
+          >
+            <i class="fa-solid fa-compass" aria-hidden="true"></i>
+            Explore Events
+          </button>
+          <button
+            class="button button-secondary"
+            type="button"
+            onclick="document.getElementById('events').scrollIntoView({ behavior: 'smooth' })"
+          >
+            <i class="fa-solid fa-flag-checkered" aria-hidden="true"></i>
+            View Rounds
+          </button>
+        </div>
+      </div>
+      <span class="hero-mark hero-mark-one" aria-hidden="true">{ }</span>
+      <span class="hero-mark hero-mark-two" aria-hidden="true">&lt;/&gt;</span>
+    </header>
+
+    <main>
+      <section class="about-section" id="about" aria-labelledby="about-title">
+        <p class="section-kicker">01 / The idea</p>
+        <h2 id="about-title">About the Event</h2>
+        <p class="about-copy">
+          Join us from <strong>Day 1<sup>st</sup> to Day 3<sup>rd</sup></strong> for
+          a sample celebration of curiosity, creativity, and code. This sample
+          event is open to <em>every</em> learner.
+        </p>
+        <p class="motto"><i>विद्या ददाति विनयम्</i></p>
+        <p class="practice-note">
+          <em>This is a practice page and is <strong>not linked to any real event</strong></em>
+        </p>
+      </section>
+
+      <section class="events-section" id="events" aria-labelledby="events-title">
+        <div class="section-heading">
+          <p class="section-kicker">02 / Pick a challenge</p>
+          <h2 id="events-title">Events</h2>
+        </div>
+        <div class="event-list">
+          <div class="event-card">
+            <span class="card-number" aria-hidden="true">01</span>
+            <h3 style="color: #eb713f;">CodeSprint</h3>
+            <p>Build a bright idea with your team. <b>Team size: 2–4 learners.</b></p>
+          </div>
+          <div class="event-card">
+            <span class="card-number" aria-hidden="true">02</span>
+            <h3>H<sub>2</sub>O Rocket Launch</h3>
+            <p>Design, test, and launch an H<sub>2</sub>O rocket. <b>Team size: 2–4 learners.</b></p>
+          </div>
+          <div class="event-card">
+            <span class="card-number" aria-hidden="true">03</span>
+            <h3>Math Mania</h3>
+            <p>Put your skills to the test: a<sup>2</sup> + b<sup>2</sup> = c<sup>2</sup>. <b>Team size: 2–4 learners.</b></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="contact-intro">
+          <p class="section-kicker">03 / Get in touch</p>
+          <h2 id="contact-title">Contact</h2>
+        </div>
+        <ul class="contact-list">
+          <li><i class="fa-solid fa-envelope" aria-hidden="true"></i><span>sample@example.com</span></li>
+          <li><i class="fa-solid fa-phone" aria-hidden="true"></i><span>00000 00000</span></li>
+          <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Room 101</span></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <span>© CodeQuest — practice page by Md Nurain</span>
+      <a href="#top" aria-label="Back to top">Back to top <span aria-hidden="true">↑</span></a>
+    </footer>
+  </body>
+</html>
