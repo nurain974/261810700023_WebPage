@@ -1,16 +1,11 @@
 * {
   box-sizing: border-box;
 }
-
-html {
-  scroll-behavior: smooth;
-}
-
 body {
   margin: 0;
   background: #f8f8f3;
   color: #1b292b;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: sans-serif;
   font-size: 16px;
   line-height: 1.6;
 }
@@ -54,14 +49,13 @@ body {
   color: #c9e85b;
 }
 
-.hero-copy {
-  position: relative;
-  z-index: 1;
-  max-width: 1180px;
+.top_space{
+  position:absolute;
+  
   margin: 82px auto 0;
 }
 
-.eyebrow,
+.hook,
 .section-kicker {
   margin: 0 0 12px;
   color: #7e9a96;
